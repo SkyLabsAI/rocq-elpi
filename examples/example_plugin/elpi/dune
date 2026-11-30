@@ -20,3 +20,15 @@
   (with-stdout-to %{target}
    (progn
      (run rocq_elpi_shafile %{deps})))))
+
+(install
+ (files
+  (glob_files (*.elpi with_prefix coq/user-contrib/myExtension/lib/)))
+ (section lib_root)
+ (package myExtension))
+
+(install
+ (files
+  (glob_files (*.elpi with_prefix lib/rocq.d/)))
+ (section lib)
+ (package myExtension))
