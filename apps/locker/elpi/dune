@@ -20,3 +20,9 @@
   (glob_files (*.elpi with_prefix coq/user-contrib/elpi/apps/locker/elpi/)))
  (section lib_root)
  (package rocq-elpi))
+
+(install
+ (files
+  (glob_files (*.elpi with_prefix apps/locker/files/rocq.d/)))
+ (section lib)
+ (package rocq-elpi))

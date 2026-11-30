@@ -20,3 +20,9 @@
   (glob_files (*.elpi with_prefix coq/user-contrib/elpi/apps/derive/elpi/)))
  (section lib_root)
  (package rocq-elpi))
+
+(install
+ (files
+  (glob_files (*.elpi with_prefix apps/derive/files/rocq.d/)))
+ (section lib)
+ (package rocq-elpi))
