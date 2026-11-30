@@ -10,6 +10,7 @@ doc: "https://url/to/documentation"
 bug-reports: "https://github.com/username/reponame/issues"
 depends: [
   "dune" {>= "3.26"}
+  "myExtension"
   "rocq-elpi"
   "odoc" {with-doc}
 ]

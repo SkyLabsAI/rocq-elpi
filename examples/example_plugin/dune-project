@@ -25,6 +25,6 @@
  (name myExtension-tests)
  (synopsis "myExtension tests - do not install")
  (description "myExtension tests - do not install")
- (depends rocq-elpi))
+ (depends myExtension rocq-elpi))
 
 ; See the complete stanza docs at https://dune.readthedocs.io/en/stable/reference/dune-project/index.html
