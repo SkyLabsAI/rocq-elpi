@@ -2,7 +2,6 @@
  (name elpi)
  (public_name rocq-elpi)
  (package rocq-elpi)
- (legacy_install)
  (generate_project_file)
  (plugins rocq-elpi.elpi)
  (theories rocq-elpi.files))

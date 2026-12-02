@@ -2,7 +2,6 @@
  (name elpi.apps.locker)
  (public_name rocq-elpi.apps.locker)
  (package rocq-elpi)
- (legacy_install)
  (generate_project_file)
  (theories rocq-elpi rocq-elpi.apps.locker.files))
 

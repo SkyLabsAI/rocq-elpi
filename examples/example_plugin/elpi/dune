@@ -6,8 +6,7 @@
   ; will use the plugin defined in src
  (plugins myExtension.plugin)
  (generate_project_file)
- (package myExtension)
- (legacy_install))
+ (package myExtension))
 
 (include_subdirs qualified)
 
@@ -20,12 +19,6 @@
   (with-stdout-to %{target}
    (progn
      (run rocq_elpi_shafile %{deps})))))
-
-(install
- (files
-  (glob_files (*.elpi with_prefix coq/user-contrib/myExtension/lib/)))
- (section lib_root)
- (package myExtension))
 
 (install
  (files

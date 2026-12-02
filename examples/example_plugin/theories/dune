@@ -12,7 +12,6 @@
   ; the rocq files in this folder use the pluging defined in src/
  (plugins myExtension.plugin)
  (generate_project_file)
- (package myExtension)
- (legacy_install))
+ (package myExtension))
 
 (include_subdirs qualified)

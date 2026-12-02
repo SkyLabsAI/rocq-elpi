@@ -2,7 +2,6 @@
  (name elpi.apps.tc.elpi)
  (public_name rocq-elpi.apps.tc.files)
  (package rocq-elpi)
- (legacy_install)
  (generate_project_file)
 )
 
@@ -14,12 +13,6 @@
   (with-stdout-to %{target}
    (progn
      (run rocq_elpi_shafile %{deps})))))
-
-(install
- (files
-  (glob_files (*.elpi with_prefix coq/user-contrib/elpi/apps/tc/elpi/)))
- (section lib_root)
- (package rocq-elpi))
 
 (install
  (files

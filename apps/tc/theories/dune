@@ -2,7 +2,6 @@
  (name elpi.apps.tc)
  (public_name rocq-elpi.apps.tc)
  (package rocq-elpi)
- (legacy_install)
  (generate_project_file)
  (flags -w -all -w -elpi)
  (theories rocq-elpi rocq-elpi.apps.tc.files)

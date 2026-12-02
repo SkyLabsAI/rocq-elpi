@@ -2,7 +2,6 @@
  (name elpi_elpi) ; FIXME
  (public_name rocq-elpi.files)
  (package rocq-elpi)
- (legacy_install)
  (generate_project_file))
 
 (rule
@@ -13,12 +12,6 @@
   (with-stdout-to %{target}
    (progn
      (run rocq_elpi_shafile %{deps})))))
-
-(install
- (files
-  (glob_files (*.elpi with_prefix coq/user-contrib/elpi_elpi/)))
- (section lib_root)
- (package rocq-elpi))
 
 (install
  (files

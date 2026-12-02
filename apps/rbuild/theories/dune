@@ -2,7 +2,6 @@
  (name elpi.apps.rbuild)
  (public_name rocq-elpi.apps.rbuild)
  (package rocq-elpi)
- (legacy_install)
  (generate_project_file)
  (theories
   rocq-elpi
