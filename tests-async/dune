@@ -1,0 +1,9 @@
+; The tests in this directory need proof workers. They are not in tests/
+; because a theory with (generate_project_file) cannot have (modules_flags).
+(rocq.theory
+ (name elpi.tests_async)
+ (package rocq-elpi-tests)
+ (flags
+  (:standard -async-proofs-tac-j 2))
+ (plugins rocq-elpi.elpi)
+ (theories rocq-elpi rocq-elpi.files))
